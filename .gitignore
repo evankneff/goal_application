@@ -1,0 +1,23 @@
+# Local AI working space (personal, not shared)
+ai/
+
+# Claude / Cursor config
+CLAUDE.md
+.cursorrules
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+testEnvVars*
+
+# Build output
+dist/
+build/
+.next/
+
+# OS / editor noise
+.DS_Store
+*.log
