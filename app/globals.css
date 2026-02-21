@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@theme {
+  --font-sans: var(--font-inter), Inter, system-ui, sans-serif;
+
+  /* Active state colors */
+  --color-active-yellow: #FCD34D;
+  --color-active-orange: #FB923C;
+  --color-active-green: #86EFAC;
+  --color-active-light: #FEF3C7;
+
+  /* Sleepy state colors */
+  --color-sleepy-blue: #93C5FD;
+  --color-sleepy-purple: #C4B5FD;
+  --color-sleepy-gray: #D1D5DB;
+  --color-sleepy-dark: #6B7280;
+
+  /* Rest mode colors */
+  --color-rest-navy: #1E3A8A;
+  --color-rest-deep-blue: #1E40AF;
+  --color-rest-gold: #FBBF24;
+  --color-rest-white: #F9FAFB;
+  --color-rest-accent: #FDE68A;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+  --shadow-glow: 0 0 20px rgba(251, 191, 36, 0.3);
+
+  /* Border radius */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: linear-gradient(to bottom right, #f8fafc, #eff6ff);
+  color: #1f2937;
+  min-height: 100vh;
+}
